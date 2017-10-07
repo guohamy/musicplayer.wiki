@@ -1,0 +1,1 @@
+Copyright 2017 guohamy.cn Inc. All rights reserved.
