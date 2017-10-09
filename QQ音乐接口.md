@@ -6,7 +6,7 @@ http://s.music.qq.com/fcgi-bin/music_search_new_platform?t=0&n={2}&aggr=1&cr=1&l
 * {2}=当前页的返回数量
 * {3}=默认为0,是登录的QQ号ID
 
-![JSON](http://www.guohamy.cn/file/code.jpg)
+![JSON](http://www.guohamy.cn/file/images/code.jpg)
 
 "f": "101369814|算什么男人|4558|周杰伦|852856|哎呦，不错哦|2496580|289|6|1|0|11580808|4632445|320000|0|31933476|32002118|6708265|6989683|0|001Js78a40BZU6|0025NhlN2yWrP4|001uqejs3d6EID|31|0"
 * id = 101369814
